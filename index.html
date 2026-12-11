@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wassit Express | وسيط شراء من AliExpress إلى الجزائر</title>
+<meta name="description" content="اطلب من AliExpress وتصلك الطلبية في الجزائر. سعر واضح بالدينار، دفع بالبطاقة الذهبية، متابعة حتى التسليم.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ann">اطلب من AliExpress إلى الجزائر، والدفع بالبطاقة الذهبية</div>
+<header>
+  <div class="w">
+    <div class="hd">
+      <a class="logo" href="#"><span dir="ltr">Wassit Express</span><small>وسيط شراء من AliExpress</small></a>
+      <form class="search" action="https://www.aliexpress.com/wholesale" method="get" target="_blank" role="search">
+        <input name="SearchText" type="search" placeholder="ابحث عن منتج في AliExpress" aria-label="ابحث عن منتج">
+        <button type="submit">بحث</button>
+      </form>
+      
+    </div>
+    
+  </div>
+</header>
+
+<main class="w">
+  <div class="hero">
+    <div>
+      <h1>تسوّق من AliExpress، ونوصلها لك في الجزائر</h1>
+      <p>ابحث عن منتجك، انسخ رابطه، وأرسله لنا. نؤكد السعر بالدينار ونتابع الشحنة حتى التسليم.</p>
+      
+    </div>
+    
+  </div>
+
+  <section class="card order" id="order">
+    <div>
+      <h2 class="t">اطلب منتجك</h2>
+      <label>رابط المنتج في AliExpress
+        <input id="link" type="url" inputmode="url" dir="ltr" placeholder="https://www.aliexpress.com/item/..."></label>
+      <div class="g3">
+        <label>السعر ($)<input id="price" type="number" min="0" step="0.01" inputmode="decimal" value="10"></label>
+        <label>الشحن ($)<input id="ship" type="number" min="0" step="0.01" inputmode="decimal" value="2"></label>
+        <label>الكمية<input id="qty" type="number" min="1" step="1" inputmode="numeric" value="1"></label>
+      </div>
+      <div class="g2">
+        <label>اللون<input id="color" placeholder="مثال: أسود"></label>
+        <label>المقاس أو الخيار<input id="size" placeholder="مثال: XL"></label>
+      </div>
+      <div class="g2">
+        <label>الاسم<input id="name" autocomplete="name"></label>
+        <label>رقم الهاتف<input id="phone" type="tel" inputmode="tel" autocomplete="tel"></label>
+      </div>
+      <label>الولاية<select id="wil"></select></label>
+      <label>ملاحظات<textarea id="notes" placeholder="أي تفصيل آخر عن المنتج"></textarea></label>
+      <p class="note">أضف لقطة شاشة للمنتج بعد اختيار اللون والمقاس عند إرسال الطلب في المحادثة.</p>
+    </div>
+    <aside class="sum" aria-live="polite">
+      <h3>ملخص السعر</h3>
+      <div class="ln"><span>المنتج والشحن</span><span id="o-base"></span></div>
+      <div class="ln"><span>أجر الخدمة (<span id="o-pct"></span>%)</span><span id="o-fee"></span></div>
+      <div class="ln"><span>سعر الصرف</span><span><span id="o-rate"></span> دج/$</span></div>
+      <div class="tot"><span>الإجمالي</span><b id="o-total"></b></div>
+      <p class="note">تقدير أولي. نراجع المنتج ونؤكد السعر النهائي، وبعد موافقتك تدفع المبلغ كاملًا بالبطاقة الذهبية.</p>
+      <p class="err" id="err"></p>
+      <a class="btn wa" id="send-wa" href="#" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a>
+      <button class="btn tg" id="send-tg" type="button">أرسل الطلب عبر تيليغرام</button>
+      <p class="note" id="done"></p>
+    </aside>
+  </section>
+
+  <section class="card">
+    <h2 class="t">الشروط والسياسة</h2>
+    <div class="terms">
+      <div><h3>الدفع</h3><p>يُدفع المبلغ كاملًا بعد تأكيد السعر النهائي، ولا نشتري قبل وصول الدفع.</p></div>
+      <div><h3>مدة الشحن</h3><p>تُحدَّث مدة الشحن بعد تأكيد الطلبية، وتختلف حسب المنتج وطريقة الشحن.</p></div>
+      <div><h3>الإلغاء والاسترجاع</h3><p>إن تعذر شراء المنتج نعيد لك مبلغك. وإن وصل مخالفًا لطلبك نساعدك في فتح نزاع لدى AliExpress.</p></div>
+    </div>
+  </section>
+
+  </main>
+
+<footer>
+  <div class="w">
+    <div class="l"><a href="https://wa.me/213697872996" id="f-wa" target="_blank" rel="noopener">واتساب</a><a href="https://t.me/zed_tecx" id="f-tg" target="_blank" rel="noopener">تيليغرام</a><a href="mailto:rahal2017rida@gmail.com">البريد الإلكتروني</a></div>
+    Wassit Express، خدمة وسيط شراء مستقلة. هذا الموقع غير تابع لشركة AliExpress ولا تمثلها، وAliExpress علامة تجارية تعود لأصحابها.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
